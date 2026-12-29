@@ -40,3 +40,7 @@ body.m #bar{opacity:1}body.m #bar *{pointer-events:auto}body.show:not(.m){cursor
 .show #s .playb{position:absolute;display:flex;align-items:center;justify-content:center;pointer-events:none;z-index:2}
 .show #s .playb b{width:16%;aspect-ratio:1;max-width:110px;border-radius:50%;background:rgba(255,210,63,.95);display:flex;align-items:center;justify-content:center;color:#0B2FA8;font-size:min(4vw,46px);padding-left:.15em;box-shadow:0 6px 20px rgba(0,0,0,.4)}
 .show #s .playb.off{display:none}
+/* כרטיס מערך עם קישור לדפי העבודה */
+.card .go{display:flex;flex-direction:column;gap:6px;color:#fff;text-decoration:none}
+.card .ws{margin:4px 16px 0;align-self:flex-start;background:#FFD23F;color:#0B2FA8;border-radius:8px;padding:6px 12px;font-size:17px;font-weight:700;text-decoration:none}
+.card .ws:hover,.card .ws:focus-visible{outline:3px solid #fff}

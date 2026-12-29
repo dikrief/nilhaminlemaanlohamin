@@ -19,6 +19,7 @@
   <button id="next">הבא</button>
   <span class="sp"></span>
   <button id="all">כל השקפים</button>
+  <a id="ws" href="#" target="_blank" rel="noopener">📄 דפי עבודה</a>
   <button id="nt">הערות למורה</button>
   <button id="fs">מסך מלא</button>
 </div>
@@ -28,6 +29,7 @@
 const $ = (i) => document.getElementById(i);
 const slug = new URLSearchParams(location.search).get('d');
 const base = 'decks/' + slug + '/';
+document.getElementById('ws').href = base + 'worksheets.pdf';
 let S = [], i = 0, t;
 
 function err(m) { $('err').textContent = m; $('err').style.display = 'block'; setTimeout(() => { $('err').style.display = 'none'; }, 5000); }

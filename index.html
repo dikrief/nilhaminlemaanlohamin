@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>הצגת סדנאות</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<header class="top">
+  <h1>הצגת סדנאות</h1>
+  <p>בוחרים מערך ומציגים. מיתר והשעונים נמצאים בתוך השקפים.</p>
+</header>
+<main id="list"><p class="muted">טוען...</p></main>
+<script>
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+fetch('decks/index.json').then((r) => r.json()).then((ix) => {
+  document.getElementById('list').innerHTML = ix.programs.map((p) => `
+    <section class="prog"><h2>${esc(p.name)}</h2>
+      <div class="cards">${p.decks.map((d) => `
+        <a class="card" href="show.html?d=${encodeURIComponent(d.slug)}">
+          <img src="${esc(d.cover)}" alt="" loading="lazy">
+          <b>${esc(d.title)}</b><span>${d.n} שקפים</span>
+        </a>`).join('')}</div>
+    </section>`).join('');
+}).catch(() => { document.getElementById('list').innerHTML = '<p class="muted">לא הצלחתי לטעון את רשימת המערכים.</p>'; });
+</script>
+</body>
+</html>

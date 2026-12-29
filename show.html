@@ -49,6 +49,13 @@ function go(k) {
     v.onclick = (e) => { e.stopPropagation(); tog(); };
     v.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); tog(); } };
     s.append(v);
+    if (x.full) {
+      v.classList.add('full');
+      const b = document.createElement('div'); b.className = 'playb'; b.style.cssText = v.style.cssText; b.innerHTML = '<b>▶</b>'; s.append(b);
+      v.onplay = () => { v.classList.add('big'); b.classList.add('off'); };
+      v.onpause = () => { v.classList.remove('big'); b.classList.remove('off'); };
+      v.onended = () => { v.pause(); v.load(); v.classList.remove('big'); b.classList.remove('off'); };
+    }
   }
   $('cnt').textContent = (k + 1) + ' / ' + S.length;
   $('notes').textContent = d.note || 'אין הערות לשקף הזה';

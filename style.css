@@ -44,3 +44,17 @@ body.m #bar{opacity:1}body.m #bar *{pointer-events:auto}body.show:not(.m){cursor
 .card .go{display:flex;flex-direction:column;gap:6px;color:#fff;text-decoration:none}
 .card .ws{margin:4px 16px 0;align-self:flex-start;background:#FFD23F;color:#0B2FA8;border-radius:8px;padding:6px 12px;font-size:17px;font-weight:700;text-decoration:none}
 .card .ws:hover,.card .ws:focus-visible{outline:3px solid #fff}
+.home .top{position:relative}
+.home .top .out{position:absolute;top:24px;left:6vw;background:none;border:1px solid #5b6aa8;color:#c9d3f5;border-radius:10px;padding:8px 16px;font:inherit;font-size:16px;cursor:pointer}
+.home .top .out:hover{border-color:#FFD23F;color:#FFD23F}
+body.login{min-height:100vh;display:flex;align-items:center;justify-content:center}
+.loginbox{background:#0c1d5c;border:1px solid #2a3c86;border-radius:20px;padding:40px 44px;width:min(380px,86vw);display:flex;flex-direction:column;gap:16px}
+.loginbox h1{margin:0}
+.loginbox p{margin:-8px 0 8px;color:#c9d3f5;font-size:18px}
+.loginbox label{display:flex;flex-direction:column;gap:6px;font-size:17px;color:#dfe5fb}
+.loginbox input{font:inherit;font-size:19px;padding:11px 14px;border-radius:10px;border:1px solid #3b4d96;background:#061447;color:#fff}
+.loginbox input:focus{outline:2px solid #FFD23F;border-color:transparent}
+.loginbox .rem{flex-direction:row;align-items:center;gap:10px;font-size:16px}
+.loginbox .rem input{width:20px;height:20px;padding:0}
+.loginbox button{font:inherit;font-size:20px;font-weight:700;background:#FFD23F;color:#050f3d;border:0;border-radius:12px;padding:13px;cursor:pointer;margin-top:6px}
+.loginbox .msg{min-height:24px;color:#ffb39a;font-size:16px}

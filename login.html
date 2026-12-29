@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>כניסה</title>
+<link rel="stylesheet" href="style.css">
+<script src="auth.js"></script>
+</head>
+<body class="home login">
+<form id="f" class="loginbox" autocomplete="on">
+  <h1>הצגת סדנאות</h1>
+  <p>כניסה למורים ולמנחים</p>
+  <label>שם משתמש<input id="u" name="username" autocomplete="username" required></label>
+  <label>סיסמה<input id="p" name="password" type="password" autocomplete="current-password" required></label>
+  <label class="rem"><input id="r" type="checkbox" checked> לזכור אותי במחשב הזה</label>
+  <button type="submit">כניסה</button>
+  <div id="msg" class="msg" role="alert"></div>
+</form>
+<script>
+const next = new URLSearchParams(location.search).get('next') || 'index.html';
+const safeNext = /^[\w.-]*\.html(\?[^#]*)?(#.*)?$/.test(next) ? next : 'index.html';
+document.getElementById('f').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const k = await authKey(document.getElementById('u').value, document.getElementById('p').value);
+  if (k === AUTH_HASH) {
+    (document.getElementById('r').checked ? localStorage : sessionStorage).setItem('nl-auth', k);
+    location.replace(safeNext);
+  } else {
+    document.getElementById('msg').textContent = 'שם המשתמש או הסיסמה לא נכונים. נסו שוב.';
+    document.getElementById('p').value = ''; document.getElementById('p').focus();
+  }
+});
+</script>
+</body>
+</html>

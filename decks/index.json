@@ -12,37 +12,37 @@
     },
     {
      "slug": "persona-b",
-     "title": "שיעור 1ב · אחרי המפגש",
-     "n": 14,
-     "cover": "decks/persona-b/media/r3012-s01.jpg",
+     "title": "שיעור 1 · אחרי המפגש",
+     "n": 22,
+     "cover": "decks/persona-b/media/r2-s01.jpg",
      "ws": "decks/persona-b/worksheets.pdf"
     },
     {
      "slug": "ch2",
-     "title": "פרק 2 · רעיונות",
-     "n": 15,
-     "cover": "decks/ch2/media/r3012-s01.jpg",
+     "title": "פרק 2 · סקר שוק ורעיונות",
+     "n": 13,
+     "cover": "decks/ch2/media/r2-s01.jpg",
      "ws": "decks/ch2/worksheets.pdf"
     },
     {
      "slug": "ch3",
      "title": "פרק 3 · דגם ראשון",
-     "n": 15,
-     "cover": "decks/ch3/media/r3012-s01.jpg",
+     "n": 23,
+     "cover": "decks/ch3/media/r2-s01.jpg",
      "ws": "decks/ch3/worksheets.pdf"
     },
     {
      "slug": "ch4",
      "title": "פרק 4 · שומעים ומשפרים",
-     "n": 15,
-     "cover": "decks/ch4/media/r3012-s01.jpg",
+     "n": 11,
+     "cover": "decks/ch4/media/r2-s01.jpg",
      "ws": "decks/ch4/worksheets.pdf"
     },
     {
      "slug": "ch5",
      "title": "פרק 5 · עמוד אחד ופיץ׳",
      "n": 16,
-     "cover": "decks/ch5/media/r3012-s01.jpg",
+     "cover": "decks/ch5/media/r2-s01.jpg",
      "ws": "decks/ch5/worksheets.pdf"
     }
    ]

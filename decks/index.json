@@ -4,38 +4,45 @@
    "name": "נלחמים למען לוחמים",
    "decks": [
     {
-     "slug": "persona",
-     "title": "שיעור 1 · הפרסונה",
-     "n": 25,
-     "cover": "decks/persona/media/27ef1b3e41.jpg",
-     "ws": "decks/persona/worksheets.pdf"
+     "slug": "persona-a",
+     "title": "שיעור 1א · לפני המפגש",
+     "n": 14,
+     "cover": "decks/persona-a/media/r3012-s01.jpg",
+     "ws": "decks/persona-a/worksheets.pdf"
+    },
+    {
+     "slug": "persona-b",
+     "title": "שיעור 1ב · אחרי המפגש",
+     "n": 14,
+     "cover": "decks/persona-b/media/r3012-s01.jpg",
+     "ws": "decks/persona-b/worksheets.pdf"
     },
     {
      "slug": "ch2",
      "title": "פרק 2 · רעיונות",
-     "n": 14,
-     "cover": "decks/ch2/media/c290836e9d.jpg",
+     "n": 15,
+     "cover": "decks/ch2/media/r3012-s01.jpg",
      "ws": "decks/ch2/worksheets.pdf"
     },
     {
      "slug": "ch3",
      "title": "פרק 3 · דגם ראשון",
      "n": 15,
-     "cover": "decks/ch3/media/1167f17dad.jpg",
+     "cover": "decks/ch3/media/r3012-s01.jpg",
      "ws": "decks/ch3/worksheets.pdf"
     },
     {
      "slug": "ch4",
      "title": "פרק 4 · שומעים ומשפרים",
      "n": 15,
-     "cover": "decks/ch4/media/84cdc06710.jpg",
+     "cover": "decks/ch4/media/r3012-s01.jpg",
      "ws": "decks/ch4/worksheets.pdf"
     },
     {
      "slug": "ch5",
      "title": "פרק 5 · עמוד אחד ופיץ׳",
      "n": 16,
-     "cover": "decks/ch5/media/156e5514e9.jpg",
+     "cover": "decks/ch5/media/r3012-s01.jpg",
      "ws": "decks/ch5/worksheets.pdf"
     }
    ]
